@@ -1,0 +1,8 @@
+[Unit]
+Description=Laravel for Rust scheduler
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/laravel-rust
+ExecStart=/srv/laravel-rust/target/release/laravel-rust schedule:run

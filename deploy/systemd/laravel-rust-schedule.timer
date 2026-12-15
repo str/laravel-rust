@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the Laravel for Rust scheduler each minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Persistent=true
+Unit=laravel-rust-schedule.service
+
+[Install]
+WantedBy=timers.target

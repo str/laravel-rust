@@ -1,0 +1,14 @@
+[Unit]
+Description=Laravel for Rust web server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/laravel-rust
+ExecStart=/srv/laravel-rust/target/release/laravel-rust
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=default.target
